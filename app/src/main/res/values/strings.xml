@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">StudyPlannerApp</string>
+    <string name="title_add_subject">Add Subject</string>
+    <string name="title_edit_subject">Edit Subject</string>
+</resources>
